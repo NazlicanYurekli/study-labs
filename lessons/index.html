@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Notebooks</title>
+<meta name="description" content="Jupyter notebooks for the optics course.">
+<style>
+  :root {
+    --bg: #f6f7f9; --panel: #fff; --ink: #1d2430; --muted: #5d6675; --line: #dfe3ea;
+    --blue: #2F7FC1; --orange: #E8871E; --soft: #eef4fb;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #14181f; --panel: #1b2029; --ink: #e8ecf2; --muted: #9aa5b5; --line: #2b323d;
+      --blue: #5aa3dd; --orange: #f0a24c; --soft: #222b36;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #14181f; --panel: #1b2029; --ink: #e8ecf2; --muted: #9aa5b5; --line: #2b323d;
+    --blue: #5aa3dd; --orange: #f0a24c; --soft: #222b36;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); line-height: 1.55;
+         font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 48px 16px 72px; }
+  h1 { font-size: 27px; margin: 0 0 10px; letter-spacing: -0.01em; }
+  h2 { font-size: 15px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted);
+       margin: 36px 0 12px; font-weight: 600; }
+  p { max-width: 44em; margin: 10px 0; }
+  a { color: var(--blue); }
+  .back { font-size: 14px; display: inline-block; margin-bottom: 22px; }
+  ul.nb { list-style: none; padding: 0; margin: 0; }
+  ul.nb li { background: var(--panel); border: 1px solid var(--line); border-radius: 10px;
+             padding: 11px 14px; margin-bottom: 8px; font-size: 15px; }
+  .note { background: var(--soft); border: 1px solid var(--line); border-left: 3px solid var(--orange);
+          border-radius: 10px; padding: 14px 16px; font-size: 14.5px; margin-top: 28px; }
+  code { background: var(--soft); padding: 1px 5px; border-radius: 4px; font-size: 92%; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="../">&larr; all labs</a>
+  <h1>Notebooks</h1>
+  <p>Jupyter notebooks for the optics course, for working outside the browser labs. They need
+  <code>numpy</code>, <code>scipy</code>, <code>matplotlib</code> and <code>jupyter</code>.</p>
+
+  <h2>Optics</h2>
+  <ul class="nb">
+    <li><a href="optics/00%20Start%20here.ipynb">00 · Start here</a></li>
+    <li><a href="optics/A1%20Rays,%20lenses%20and%20the%20microscope.ipynb">A1 · Rays, lenses and the microscope</a></li>
+    <li><a href="optics/A2%20Waves%20and%20interference.ipynb">A2 · Waves and interference</a></li>
+    <li><a href="optics/A3%20Diffraction,%20the%20focused%20beam%20and%20the%20pinhole.ipynb">A3 · Diffraction, the focused beam and the pinhole</a></li>
+    <li><a href="optics/A4%20The%20lens%20as%20a%20Fourier%20transformer.ipynb">A4 · The lens as a Fourier transformer</a></li>
+    <li><a href="optics/B1%20TIRF%20and%20the%20evanescent%20wave.ipynb">B1 · TIRF and the evanescent wave</a></li>
+  </ul>
+
+
+</div>
+</body>
+</html>

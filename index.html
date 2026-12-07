@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Study Labs</title>
+<meta name="description" content="Three browser labs for optics and imaging, immunology and glycobiology: change one thing, predict before you look, and the page checks the answer.">
+<style>
+  :root {
+    --bg: #f6f7f9; --panel: #fff; --ink: #1d2430; --muted: #5d6675; --line: #dfe3ea;
+    --blue: #2F7FC1; --orange: #E8871E; --green: #2e9d5b; --soft: #eef4fb;
+    --shadow: 0 1px 2px rgba(29,36,48,.06), 0 8px 24px rgba(29,36,48,.05);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #14181f; --panel: #1b2029; --ink: #e8ecf2; --muted: #9aa5b5; --line: #2b323d;
+      --blue: #5aa3dd; --orange: #f0a24c; --green: #5cc185; --soft: #222b36;
+      --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.25);
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #14181f; --panel: #1b2029; --ink: #e8ecf2; --muted: #9aa5b5; --line: #2b323d;
+    --blue: #5aa3dd; --orange: #f0a24c; --green: #5cc185; --soft: #222b36;
+    --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.25);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    line-height: 1.55; -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 0 16px 72px; }
+  header { padding: 56px 0 8px; }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 6px; letter-spacing: -0.01em; }
+  .byline { font-size: 15px; font-weight: 600; margin: 0 0 14px; }
+  .byline span { font-weight: 400; color: var(--muted); }
+  .lede { font-size: 17px; color: var(--muted); margin: 0 0 6px; max-width: 46em; }
+  h2 { font-size: 15px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted);
+       margin: 44px 0 14px; font-weight: 600; }
+  p { margin: 10px 0; max-width: 46em; }
+  a { color: var(--blue); }
+  .grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(265px, 1fr)); }
+  .card {
+    display: block; background: var(--panel); border: 1px solid var(--line); border-radius: 12px;
+    padding: 16px 18px; text-decoration: none; color: inherit; box-shadow: var(--shadow);
+    transition: transform .12s ease, border-color .12s ease;
+  }
+  .card:hover { transform: translateY(-2px); border-color: var(--blue); }
+  .card .name { font-weight: 700; font-size: 16px; margin-bottom: 4px; }
+  .card .sub { font-size: 13.5px; color: var(--muted); }
+  .card .tags { margin-top: 10px; font-size: 12px; color: var(--muted); }
+  .card .name a { color: inherit; text-decoration: none; }
+  .card .name a:hover { color: var(--blue); }
+  .card .more { margin-top: 11px; padding-top: 10px; border-top: 1px solid var(--line);
+                font-size: 12.5px; color: var(--muted); }
+  .card .more a { font-weight: 600; white-space: nowrap; }
+  .note { background: var(--soft); border: 1px solid var(--line); border-left: 3px solid var(--orange);
+          border-radius: 10px; padding: 14px 16px; font-size: 14.5px; }
+  .note p { margin: 6px 0; }
+  ul { padding-left: 1.1em; max-width: 46em; }
+  li { margin: 7px 0; }
+  footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line);
+           font-size: 13px; color: var(--muted); }
+  code { background: var(--soft); padding: 1px 5px; border-radius: 4px; font-size: 92%; }
+  @media (max-width: 520px) { header { padding-top: 34px; } h1 { font-size: 25px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>Study labs</h1>
+  <p class="byline">Nazlıcan Yürekli &middot; <span>courses, syllabi and simulation design</span></p>
+  <p class="lede">Three labs that run in the browser: optics and microscopy, immunology and
+  glycobiology. You change one thing at a time, predict what will happen,
+  and the page checks your answer.</p>
+</header>
+
+<div class="note">
+  <p><strong>These were built for one reader — me.</strong> I made them to teach myself, so the pages
+  speak in the second person. I have left that voice alone rather than sand it off. You are welcome to
+  use any of it.</p>
+</div>
+
+<h2>The labs</h2>
+<div class="grid">
+  <div class="card">
+    <div class="name"><a href="optics/">Optics Lab</a></div>
+    <div class="sub">Build optical setups and watch the light.</div>
+    <div class="tags">rays · interference · diffraction · Fourier optics · a design bench</div>
+    <div class="more"><a href="optics/imaging.html">Imaging &rarr;</a>
+      microscopes and super-resolution: TIRF, STORM, DNA-PAINT, MINFLUX, MIET/GIET, TFM, light-sheet</div>
+  </div>
+  <a class="card" href="immunology/">
+    <div class="name">Immunology Lab</div>
+    <div class="sub">Play with the immune system and check your thinking.</div>
+    <div class="tags">complement · V(D)J · kinetic proofreading · the thymus · tumours · CAR T</div>
+  </a>
+  <a class="card" href="glycobiology/">
+    <div class="name">Glycobiology Lab</div>
+    <div class="sub">Build sugars, glycans and the proteins that read them.</div>
+    <div class="tags">stereochemistry · biosynthesis · lectins · SNFG symbols · cancer glycans</div>
+  </a>
+</div>
+
+<h2>How a module works</h2>
+<ul>
+  <li>Read the named sections of the source — about 20 to 40 minutes.</li>
+  <li>Use the simulation: <strong>change one thing, predict before you look</strong>, and the app checks the answer.</li>
+  <li>Answer two or three questions in your own words. Model answers stay hidden until you ask.</li>
+  <li>Work one case as a question, not as a summary.</li>
+  <li>Every quote on a page is checked by code against the downloaded source text, so the pages cannot
+      drift away from what the source actually says.</li>
+</ul>
+
+<h2>Syllabi</h2>
+<ul>
+  <li><a href="https://github.com/NazlicanYurekli/study-labs/blob/main/syllabus/immunology.md">Immunology</a> — 21 modules, from the cells to CAR T design.</li>
+  <li><a href="https://github.com/NazlicanYurekli/study-labs/blob/main/syllabus/glycobiology.md">Glycobiology</a> — from the chemistry of one sugar to tumour glycans.</li>
+</ul>
+<p>There are also Jupyter notebooks in <a href="lessons/">lessons/</a> for the optics course, if you
+would rather work in a notebook than in the page.</p>
+
+<h2>Running them</h2>
+<p>Everything here is static: plain HTML, CSS and JavaScript with no build step. Open a lab from the
+links above, or clone the repository and open <code>index.html</code> in a browser.</p>
+
+<footer>
+  Sources and licences are listed in <a href="https://github.com/NazlicanYurekli/study-labs/blob/main/SOURCES.md">SOURCES.md</a>.
+  The textbooks these courses read are not hosted here — they are linked, because they are better
+  served from where they live.
+</footer>
+
+</div>
+</body>
+</html>
